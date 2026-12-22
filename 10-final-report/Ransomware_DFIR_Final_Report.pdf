@@ -1,0 +1,251 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2901 >>
+stream
+0.06 0.13 0.22 rg 0 710 595 132 re f
+0.13 0.66 0.69 rg 0 706 595 4 re f
+0.75 0.86 0.92 rg BT /F2 10 Tf 1 0 0 1 42 812 Tm (DFIR LAB  /  FINAL REPORT  /  22 DEC 2026) Tj ET
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 768 Tm (Executive summary) Tj ET
+0.75 0.86 0.92 rg BT /F1 12 Tf 1 0 0 1 42 738 Tm (01 / Investigation overview) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 673 Tm (Purpose) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 654 Tm (Investigate ransomware-like behavior in a controlled Windows 10 VirtualBox lab using) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 639 Tm (KnowBe4 RanSim, not live malware. Examine volatile memory, logical file artifacts,) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 624 Tm (endpoint telemetry and detection engineering.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 592 Tm (Key results) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 573 Tm (Procmon: 173,771 captured events; 4,841 exported WriteFile records, all SUCCESS,) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 558 Tm (covering 1,362 distinct paths. Of these, 29 .wk writes were attributed to 707226255.cxr) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 543 Tm (\(PID 5652\).) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 511 Tm (Endpoint correlation) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 492 Tm (In a separate Sysmon run, 562801471.cxr \(PID 10376\) created or overwrote a .wk test) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 477 Tm (artifact and deleted the corresponding original document. ProcessGuid establishes the) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 462 Tm (same process instance.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 430 Tm (Detection outcome) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 411 Tm (29 exported Sysmon Event ID 11 records satisfy the experimental Sigma rule's equivalent) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 396 Tm (PowerShell conditions. This validates the observed positive matches, not detection) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 381 Tm (coverage or performance against real ransomware.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 349 Tm (Conclusion) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 330 Tm (The evidence supports simulated ransomware-like file replacement and write activity.) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 315 Tm (Cryptographic encryption, destructive intent and initial compromise were not) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 300 Tm (established. Earlier memory and Autopsy evidence must not be conflated with the December) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 285 Tm (monitoring runs.) Tj ET
+0.75 0.80 0.84 RG 42 48 m 553 48 l S
+0.35 0.41 0.48 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Controlled simulation | Portfolio edition 2.0) Tj ET
+0.35 0.41 0.48 rg BT /F2 9 Tf 1 0 0 1 510 30 Tm (1 / 6) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2953 >>
+stream
+0.06 0.13 0.22 rg 0 710 595 132 re f
+0.13 0.66 0.69 rg 0 706 595 4 re f
+0.75 0.86 0.92 rg BT /F2 10 Tf 1 0 0 1 42 812 Tm (DFIR LAB  /  FINAL REPORT  /  22 DEC 2026) Tj ET
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 768 Tm (Scope and examination) Tj ET
+0.75 0.86 0.92 rg BT /F1 12 Tf 1 0 0 1 42 738 Tm (02 / Acquisition and forensic methods) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 673 Tm (Lab) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 654 Tm (Windows 10 in Oracle VirtualBox; KnowBe4 RanSim; FTK Imager, Volatility, Autopsy 4.22.1,) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 639 Tm (Process Monitor, Sysmon and PowerShell. Controlled test files were used; networking was) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 624 Tm (disconnected for the later simulation.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 592 Tm (Memory forensics) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 573 Tm (Recovered screenshots show FTK Imager capture of memdump.mem and Volatility) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 558 Tm (windows.pslist and windows.cmdline execution. Acquisition was reported after the) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 543 Tm (simulation, limiting observation of active scenario processes. Exact acquisition time) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 528 Tm (and memory hash remain unverified.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 496 Tm (Logical file examination) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 477 Tm (Autopsy ingested the RanSim DataDir as a logical file set, not a physical disk image.) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 462 Tm (Screenshots show 29 entries in 0-Files and DAT1.docx.wk, size 263,371 bytes, MIME) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 447 Tm (application/octet-stream. Displayed timestamps and hashes were unavailable.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 415 Tm (Evidence boundaries) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 396 Tm (The earlier memory and Autopsy screenshots predate the December monitoring captures.) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 381 Tm (Procmon and Sysmon are separate simulation runs. Original PML, EVTX and memory captures) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 366 Tm (are retained privately; public documentation uses findings and reviewed derivatives.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 334 Tm (Preservation) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 315 Tm (SHA-256 baselines were calculated for capture and export files. Subsequent verification) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 300 Tm (applies only to supplied bytes, not to the authenticity of data before acquisition.) Tj ET
+0.75 0.80 0.84 RG 42 48 m 553 48 l S
+0.35 0.41 0.48 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Controlled simulation | Portfolio edition 2.0) Tj ET
+0.35 0.41 0.48 rg BT /F2 9 Tf 1 0 0 1 510 30 Tm (2 / 6) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2734 >>
+stream
+0.06 0.13 0.22 rg 0 710 595 132 re f
+0.13 0.66 0.69 rg 0 706 595 4 re f
+0.75 0.86 0.92 rg BT /F2 10 Tf 1 0 0 1 42 812 Tm (DFIR LAB  /  FINAL REPORT  /  22 DEC 2026) Tj ET
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 768 Tm (Procmon analysis) Tj ET
+0.75 0.86 0.92 rg BT /F1 12 Tf 1 0 0 1 42 738 Tm (03 / Behavioral evidence) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 673 Tm (Capture and filters) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 654 Tm (The later capture retained 173,771 events. The supplied CSV contains 4,841 WriteFile) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 639 Tm (rows, all SUCCESS; 1,362 distinct path strings. The filtered 29-row CSV equals the .wk) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 624 Tm (subset of the larger export.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 592 Tm (Process attribution) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 573 Tm (All 29 .wk writes were attributed to 707226255.cxr, PID 5652, in 0-Files. First write:) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 558 Tm (01:24:31.8447783 AM; last: 01:24:47.3837030 AM \(VM displayed time\). Span: 15.54 seconds.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 526 Tm (Supporting process evidence) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 507 Tm (MainStarter.exe PID 10360 started at 01:22:35 and ended at 01:23:16. At 01:22:44.5743335) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 492 Tm (it wrote 5,625,856 bytes to 1066040615.cxr, later seen running as PID 8948. Another) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 477 Tm (scenario executable spawned cmd.exe children.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 445 Tm (Interpretation) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 426 Tm (A cmd.exe QueryDirectory event at 01:22:40.4364037 enumerated already existing .wk) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 411 Tm (entries. Their origin is not established. WriteFile success confirms I/O completion, not) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 396 Tm (encryption or the number of uniquely modified original documents.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 364 Tm (Evidence references) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 345 Tm (Procmon screenshots 01-10; RanSim_Procmon_Events.CSV; WK_File_Activity.csv;) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 330 Tm (Evidence_Hashes.csv. The native PML captures were not supplied for independent) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 315 Tm (rehashing.) Tj ET
+0.75 0.80 0.84 RG 42 48 m 553 48 l S
+0.35 0.41 0.48 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Controlled simulation | Portfolio edition 2.0) Tj ET
+0.35 0.41 0.48 rg BT /F2 9 Tf 1 0 0 1 510 30 Tm (3 / 6) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2632 >>
+stream
+0.06 0.13 0.22 rg 0 710 595 132 re f
+0.13 0.66 0.69 rg 0 706 595 4 re f
+0.75 0.86 0.92 rg BT /F2 10 Tf 1 0 0 1 42 812 Tm (DFIR LAB  /  FINAL REPORT  /  22 DEC 2026) Tj ET
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 768 Tm (Sysmon correlation) Tj ET
+0.75 0.86 0.92 rg BT /F1 12 Tf 1 0 0 1 42 738 Tm (04 / Endpoint event reconstruction) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 673 Tm (Configuration) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 654 Tm (Sysmon schema 4.90, SHA256 hashing, process creation and termination events, and file) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 639 Tm (creation/deletion detection scoped to the RanSim directory.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 607 Tm (2026-12-22 10:21:16.988 UTC | Event 1) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 588 Tm (562801471.cxr, PID 10376; parent WmiPrvSE.exe PID 8524. ProcessGuid:) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 573 Tm ({26719b18-4f1c-6b2a-e704-000000002f00}.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 541 Tm (10:21:34.366 UTC | Events 11 and 26) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 522 Tm (Same PID and ProcessGuid: creation or overwrite of 0-Files/docu3.docx.wk and deletion of) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 507 Tm (0-Files/docu3.docx. Identical timestamps do not establish which occurred first.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 475 Tm (Separate deletion) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 456 Tm (Event 26 at 10:21:35.352 UTC concerns PID 568 and 15-Files/docu3.docx; it must not be) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 441 Tm (attributed to PID 10376.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 409 Tm (Detection window) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 390 Tm (29 Event 11 matches, 29 distinct target paths, one process instance. UTC interval) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 375 Tm (10:21:26.613 to 10:22:15.571 \(48.958 seconds\). VM display was UTC-8 in this run; Procmon) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 360 Tm (displayed times remain separate.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 328 Tm (Evidence references) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 309 Tm (Sysmon screenshots 11-18; Sigma_Detection_Results.csv; sysmon-config.xml. Full native) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 294 Tm (EVTX was not supplied.) Tj ET
+0.75 0.80 0.84 RG 42 48 m 553 48 l S
+0.35 0.41 0.48 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Controlled simulation | Portfolio edition 2.0) Tj ET
+0.35 0.41 0.48 rg BT /F2 9 Tf 1 0 0 1 510 30 Tm (4 / 6) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2712 >>
+stream
+0.06 0.13 0.22 rg 0 710 595 132 re f
+0.13 0.66 0.69 rg 0 706 595 4 re f
+0.75 0.86 0.92 rg BT /F2 10 Tf 1 0 0 1 42 812 Tm (DFIR LAB  /  FINAL REPORT  /  22 DEC 2026) Tj ET
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 768 Tm (Detection and ATT&CK) Tj ET
+0.75 0.86 0.92 rg BT /F1 12 Tf 1 0 0 1 42 738 Tm (05 / Engineering and classification) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 673 Tm (Experimental Sigma rule) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 654 Tm (Windows file_event; Image ends with .cxr AND TargetFilename ends with .wk. Rule status) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 639 Tm (experimental; level medium. Equivalent PowerShell filtering of Sysmon Event 11 yielded) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 624 Tm (29 positive matches.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 592 Tm (Validation limits) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 573 Tm (No native Sigma backend or benign baseline was tested. The original EVTX was not) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 558 Tm (supplied, so completeness, false negatives and false-positive rates cannot be measured.) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 543 Tm (Legitimate applications and authorized simulations may match.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 511 Tm (T1059.003 | Windows Command Shell) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 492 Tm (Observed command shell execution within the simulator.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 460 Tm (T1083 | File and Directory Discovery) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 441 Tm (Supported by observed directory enumeration in simulation context.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 409 Tm (T1047 | Windows Management Instrumentation) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 390 Tm (Potential only: WmiPrvSE parentage does not independently establish the execution) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 375 Tm (mechanism.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 343 Tm (T1486 | Data Encrypted for Impact) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 324 Tm (Simulation objective; file writes and replacement observed, cryptographic encryption) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 309 Tm (unverified.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 277 Tm (T1485 | Data Destruction) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 258 Tm (File deletion observed; destructive intent not established.) Tj ET
+0.75 0.80 0.84 RG 42 48 m 553 48 l S
+0.35 0.41 0.48 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Controlled simulation | Portfolio edition 2.0) Tj ET
+0.35 0.41 0.48 rg BT /F2 9 Tf 1 0 0 1 510 30 Tm (5 / 6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2681 >>
+stream
+0.06 0.13 0.22 rg 0 710 595 132 re f
+0.13 0.66 0.69 rg 0 706 595 4 re f
+0.75 0.86 0.92 rg BT /F2 10 Tf 1 0 0 1 42 812 Tm (DFIR LAB  /  FINAL REPORT  /  22 DEC 2026) Tj ET
+1 1 1 rg BT /F2 27 Tf 1 0 0 1 42 768 Tm (Integrity and conclusion) Tj ET
+0.75 0.86 0.92 rg BT /F1 12 Tf 1 0 0 1 42 738 Tm (06 / Evidence register and recommendations) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 673 Tm (SHA-256 | RanSim_Procmon_Events.CSV) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 654 Tm (11ee86cccebd7855356906b69a4a290d77477d067786adaeabc07fb0af9657b0 \(matches supplied) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 639 Tm (manifest\).) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 607 Tm (SHA-256 | WK_File_Activity.csv) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 588 Tm (1f77a3da723bd7f6843d8f93df3bac0f5eec1eb52e0df61c741cb9e1c9561f08) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 556 Tm (SHA-256 | sysmon-config.xml) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 537 Tm (342199462258fd5dfbb70794ebf7c655b77124e6c19c261ccbee49478d2b17e1) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 505 Tm (SHA-256 | Sigma_Detection_Results.csv) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 486 Tm (60035c7ed35e851f725d6ba809ab1ce44464a57e352a5d3b9ecbbd3407b671d8) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 454 Tm (SHA-256 | ransim_wk_detection.yml) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 435 Tm (071053b6609fda6de5f4cad31ae50bd3cfad044029abc2fcd52947dc22c0c729) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 403 Tm (Recommendations) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 384 Tm (Monitor file creation and deletion in correlation with process identity; investigate) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 369 Tm (unusual parent-child relationships; maintain tested offline backups and least privilege.) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 354 Tm (Test detections against benign workloads before deployment.) Tj ET
+0.06 0.32 0.38 rg BT /F2 12 Tf 1 0 0 1 42 322 Tm (Final assessment) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 303 Tm (Controlled simulation evidence supports ransomware-like behavior, not a real compromise.) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 288 Tm (Preserve originals privately and review screenshots and sanitized derivatives before) Tj ET
+0.13 0.18 0.24 rg BT /F1 10.5 Tf 1 0 0 1 42 273 Tm (publication. This report contains no host or account identifiers.) Tj ET
+0.75 0.80 0.84 RG 42 48 m 553 48 l S
+0.35 0.41 0.48 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Controlled simulation | Portfolio edition 2.0) Tj ET
+0.35 0.41 0.48 rg BT /F2 9 Tf 1 0 0 1 510 30 Tm (6 / 6) Tj ET
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000148 00000 n 
+0000000218 00000 n 
+0000000293 00000 n 
+0000000429 00000 n 
+0000003381 00000 n 
+0000003517 00000 n 
+0000006521 00000 n 
+0000006658 00000 n 
+0000009444 00000 n 
+0000009582 00000 n 
+0000012266 00000 n 
+0000012404 00000 n 
+0000015168 00000 n 
+0000015306 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+18039
+%%EOF
