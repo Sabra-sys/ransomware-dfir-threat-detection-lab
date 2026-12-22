@@ -1,0 +1,5 @@
+# Memory forensics
+
+FTK Imager was used for memory acquisition and Volatility for analysis. Acquisition occurred after simulation activity ended, limiting visibility of active scenario processes. A missing process in the dump is not proof that it never ran.
+
+Detailed plugin outputs, capture metadata and memory-image hash are pending evidence review. Do not publish raw memory dumps. Preserve original captures privately.
