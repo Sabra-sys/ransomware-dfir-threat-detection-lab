@@ -6,6 +6,19 @@ An end-to-end Digital Forensics and Incident Response (DFIR) project focused on 
 
 This project combines digital forensics, behavioral analysis, SOC monitoring, and detection engineering.
 
+## Repository navigation
+
+- [lab environment](01-lab-environment/README.md)
+- [memory forensics](02-memory-forensics/README.md)
+- [disk forensics](03-disk-forensics/README.md)
+- [procmon analysis](04-procmon-analysis/README.md)
+- [sysmon analysis](05-sysmon-analysis/README.md)
+- [detection engineering](06-detection-engineering/README.md)
+- [incident timeline](07-incident-timeline/README.md)
+- [mitre attack](08-mitre-attack/README.md)
+- [evidence integrity](09-evidence-integrity/README.md)
+- [final report](10-final-report/README.md)
+
 ## Lab Environment
 
 | Component | Technology |
