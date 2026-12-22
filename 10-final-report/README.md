@@ -1,15 +1,9 @@
-# Investigation report summary
+# Final forensic investigation report
 
-## Executive summary
-A controlled ransomware simulation was investigated using memory and disk forensics, live Procmon telemetry and Sysmon event correlation. The Procmon capture recorded 29 successful .wk file writes attributable to one scenario executable. A separate Sysmon run linked a scenario process to creation or overwrite of a .wk artifact and deletion of the corresponding original document. Experimental detection logic matched recorded Sysmon events.
+[Download the final PDF report](Ransomware_DFIR_Final_Report.pdf)
 
-## Defensive recommendations
-Maintain endpoint monitoring, correlate suspicious file creation and deletion with process identity, investigate abnormal parent-child relationships, and use tested offline backups and least privilege. Validate detections against benign workloads before deployment.
+**Portfolio edition 2.0 — 22 December 2026.** Six pages covering executive summary, memory and logical file examination, Procmon analysis, Sysmon correlation, detection engineering, MITRE ATT&CK mapping, SHA-256 evidence register and defensive recommendations.
 
-## Limitations
-No live ransomware was deployed. Cryptographic encryption was not independently verified. Memory capture timing limited volatile evidence. The two monitoring runs are separate. Sigma logic was tested via PowerShell, not a native Sigma engine.
+The original uploaded CSV exports were reviewed: 4,841 successful WriteFile records, 1,362 distinct paths, 29 .wk writes and 29 matching Sysmon Event ID 11 records. Earlier FTK Imager, Volatility and Autopsy screenshots were recovered and incorporated into the findings. Raw captures and unsanitized logs remain private. Supporting screenshot files are not yet published.
 
-The full original academic report and sanitized supporting screenshots have not yet been attached. See the numbered investigation directories for details.
-
-## Evidence review edition — 22 December 2026
-The standalone five-page investigation report was prepared with executive summary, acquisition and examination, Procmon statistics, Sysmon correlation, detection logic, MITRE mapping, limitations and defensive recommendations. The recovered pasted CSV was independently analyzed (4,841 successful WriteFile rows, 1,362 distinct paths, 29 .wk writes). Original memory and Autopsy screenshots remain unavailable. The PDF is prepared locally and not attached to GitHub yet.
+Limitations: controlled simulation only; encryption not independently verified; Autopsy used logical file ingestion rather than physical disk imaging; no native Sigma engine test; original memory, PML and EVTX captures not independently rehashed.
