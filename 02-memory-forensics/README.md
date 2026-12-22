@@ -1,8 +1,3 @@
 # Memory forensics
 
-FTK Imager was used for memory acquisition and Volatility for analysis. Acquisition occurred after simulation activity ended, limiting visibility of active scenario processes. A missing process in the dump is not proof that it never ran.
-
-Detailed plugin outputs, capture metadata and memory-image hash are pending evidence review. Do not publish raw memory dumps. Preserve original captures privately.
-
-## Evidence review status
-Earlier chat attachments available for this review were searched, but the original FTK Imager and Volatility screenshots were not recovered. Acquisition after simulation is investigator-reported; plugin output, image hash, exact capture time and process findings remain pending. No unsupported memory findings are asserted.
+Recovered original screenshots from pics.rar establish that FTK Imager captured memdump.mem and Volatility windows.pslist and windows.cmdline were used. Acquisition occurred after simulation according to the investigator, limiting visibility of active scenario processes. No active ransomware process is independently established from the recovered screenshots. Exact capture time, memory-image hash and detailed plugin findings remain pending. The original memory dump remains private.
