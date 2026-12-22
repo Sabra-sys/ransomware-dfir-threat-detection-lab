@@ -1,0 +1,17 @@
+title: RanSim Ransomware WK File Creation
+id: 7a9c2451-621f-4d82-95b1-82736f043ad2
+status: experimental
+description: Detects WK file creation during ransomware simulation.
+date: 2026-12-22
+logsource:
+    category: file_event
+    product: windows
+detection:
+    selection:
+        Image|endswith: '.cxr'
+        TargetFilename|endswith: '.wk'
+    condition: selection
+falsepositives:
+    - Authorized ransomware simulations
+    - Legitimate applications using these extensions
+level: medium
