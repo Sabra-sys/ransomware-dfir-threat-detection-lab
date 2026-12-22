@@ -1,8 +1,3 @@
-# Disk forensics
+# Logical file-system examination
 
-Autopsy was used to inspect test-file artifacts and metadata. The investigation focused on the RanSim test directories and unusual .wk suffixes. Extension changes alone do not establish encryption. File copies can alter metadata; distinguish original filesystem timestamps from copy timestamps.
-
-Detailed Autopsy screenshots, acquisition metadata and disk hash are pending evidence review. The live event timeline is documented separately.
-
-## Evidence review status
-Earlier available attachments were searched without recovering the original Autopsy screenshots. The examination workflow is investigator-reported; filesystem metadata, disk image hash and Autopsy timeline remain pending. Procmon and Sysmon file activity is independent corroboration of simulated behavior, not a substitute for disk examination.
+Autopsy 4.22.1 was used to ingest the RanSim DataDir as a logical file set, not a physical disk image. Recovered original screenshots show 29 entries in 0-Files and DAT1.docx.wk (263,371 bytes; MIME application/octet-stream). Displayed timestamps and hashes were unavailable. The screenshots predate the December live-monitoring runs; no cross-run causal inference is made. A suffix or MIME classification alone does not establish cryptographic encryption.
