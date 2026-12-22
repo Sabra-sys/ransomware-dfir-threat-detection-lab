@@ -13,3 +13,14 @@ All three events share the same ProcessGuid and PID. The two file events have id
 ## Evidence to attach
 
 Sanitized screenshots 11–18. The full EVTX and original executable hashes remain private pending review.
+
+## Reviewed screenshot evidence
+
+- 11: Sysmon service started, Event ID 4 at 10:09:41.429 UTC.
+- 12: Event Viewer displayed 3,722 records at capture-review time (not a final exported-log count).
+- 13–15: Event 11 and Event 1 agree on PID 10376 and ProcessGuid; parent process WmiPrvSE.exe PID 8524.
+- 16: separate Event 26 at 10:21:35.352 UTC, PID 568, image 477770223.cxr, target 15-Files/docu3.docx. Do not combine with PID 10376.
+- 17: correlated Event 26 at 10:21:34.366 UTC, PID 10376, target 0-Files/docu3.docx; same ProcessGuid as events 1 and 11.
+- 18: Sysmon configuration validation and EVTX export with SHA-256 calculation.
+
+Images are pending upload as redacted derivatives; no raw EVTX has been published.
