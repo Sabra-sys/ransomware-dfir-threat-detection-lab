@@ -6,6 +6,25 @@ An end-to-end Digital Forensics and Incident Response (DFIR) project focused on 
 
 This project combines digital forensics, behavioral analysis, SOC monitoring, and detection engineering.
 
+## Repository navigation
+
+- [lab environment](01-lab-environment/README.md)
+- [memory forensics](02-memory-forensics/README.md)
+- [disk forensics](03-disk-forensics/README.md)
+- [procmon analysis](04-procmon-analysis/README.md)
+- [sysmon analysis](05-sysmon-analysis/README.md)
+- [detection engineering](06-detection-engineering/README.md)
+- [incident timeline](07-incident-timeline/README.md)
+- [mitre attack](08-mitre-attack/README.md)
+- [evidence integrity](09-evidence-integrity/README.md)
+- [final report](10-final-report/README.md)
+
+## Evidence and final report
+
+- [Final forensic investigation report (PDF)](10-final-report/Ransomware_DFIR_Final_Report.pdf)
+- [Supporting evidence screenshots](evidence/README.md)
+- [Publication copy SHA-256 manifest](evidence/SHA256SUMS.txt)
+
 ## Lab Environment
 
 | Component | Technology |
@@ -27,7 +46,7 @@ This project combines digital forensics, behavioral analysis, SOC monitoring, an
 
 1. Controlled ransomware simulation
 2. Volatile memory acquisition and analysis
-3. Disk and file-system investigation
+3. Logical file-system investigation
 4. Live system activity monitoring
 5. Process tree and command-line analysis
 6. Sysmon event correlation
@@ -103,6 +122,7 @@ Calculated SHA-256 hashes for forensic capture files, exported event logs and fi
 - Procmon and Sysmon evidence were collected during separate simulation runs.
 - File creation, modification and deletion were verified, but cryptographic encryption was not independently established.
 - Sigma detection logic was tested using PowerShell rather than a dedicated Sigma detection engine.
+- Autopsy examined a logical file set rather than a physical disk image.
 
 ## Disclaimer
 
