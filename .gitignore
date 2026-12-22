@@ -1,0 +1,17 @@
+# Private forensic evidence; publish reviewed derivatives only
+*.pml
+*.evtx
+*.raw
+*.mem
+*.dmp
+*.E01
+*.e01
+*.vdi
+*.vmdk
+*.cxr
+*.tmd
+*.wk
+*.exe
+*.zip
+*.csv
+/private/
