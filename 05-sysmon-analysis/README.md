@@ -23,4 +23,10 @@ Sanitized screenshots 11–18. The full EVTX and original executable hashes rema
 - 17: correlated Event 26 at 10:21:34.366 UTC, PID 10376, target 0-Files/docu3.docx; same ProcessGuid as events 1 and 11.
 - 18: Sysmon configuration validation and EVTX export with SHA-256 calculation.
 
-Images are pending upload as redacted derivatives; no raw EVTX has been published.
+Redacted derivatives are available in the evidence folder; no raw EVTX has been published.
+
+## Supporting screenshots
+
+[Browse the supporting evidence](../evidence/05-sysmon-analysis/)
+
+[Evidence index](../evidence/README.md) | [Publication copy SHA-256 manifest](../evidence/SHA256SUMS.txt)
