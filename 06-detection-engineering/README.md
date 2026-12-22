@@ -14,3 +14,9 @@ Run the accompanying script against a private saved EVTX:
 ```
 
 The packaged script is an equivalent implementation, not independently executed here. This is a lab-specific indicator, not a general ransomware detector.
+
+## Supporting screenshots
+
+[Browse the supporting evidence](../evidence/06-detection-engineering/)
+
+[Evidence index](../evidence/README.md) | [Publication copy SHA-256 manifest](../evidence/SHA256SUMS.txt)
