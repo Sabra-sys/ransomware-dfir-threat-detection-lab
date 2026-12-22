@@ -17,3 +17,9 @@ flowchart TD
 ```
 
 Publish only sanitized screenshots. No live malware was used.
+
+## Supporting screenshots
+
+[Browse the supporting evidence](../evidence/01-lab-environment/)
+
+[Evidence index](../evidence/README.md) | [Publication copy SHA-256 manifest](../evidence/SHA256SUMS.txt)
